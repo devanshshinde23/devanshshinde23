@@ -38,6 +38,7 @@
 ### ⚙️ Backend & Frameworks
 - Spring Boot
 - Spring MVC
+- Spring Security
 - Hibernate / JPA
 
 ### 🗄️ Database
@@ -52,7 +53,7 @@
 ---
 
 ## 📂 Projects
-
+- 💸 Expense Tracker Web Application (Spring Boot + MySQL)
 - 🏨 Hotel Management System (Spring Boot + JSP + MySQL)
 - 🏥 Medical Web Application (MediTrack – Spring MVC+ PostgreSQL )
 - 🔐 CRUD Application with Login & Session Management
